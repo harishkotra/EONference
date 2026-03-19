@@ -1,0 +1,5 @@
+{
+  "name": "EONference",
+  "description": "A decentralized marketplace for verifiable AI inference using zkVerify and Horizen EON.",
+  "requestFramePermissions": []
+}
